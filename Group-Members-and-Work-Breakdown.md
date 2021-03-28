@@ -21,17 +21,19 @@ Greta Hayes, Christine Yang, Kevin Mao, Hank Chen
 * Business list index from database(images/business names and info) → Hank
 
 ## Day 3 (Wednesday)
-### Search/Nav Bar/Footer
-* Render search results on map and list
-* Frontend rendering/styling of search bar
-* Fetch info from database(items index)
+### Search/NavBar/Footer
+* Render search results on map and list → Greta/Kevin
+* Frontend rendering/styling of search bar → Christine
+* Fetch info from database(items index) → Hank
 
 ## Day 4 (Thursday)
 ### Business Info/Reviews
-* Review Form → 
-* Business Info Page → 
-* Store Reviews inside database (reviews index)
+* Review Form → Greta
+* Business Info Page → Christine
+* Store Reviews inside database (reviews index) → Hank/Kevin
 
 ## Day 5 (Friday)
 ### 
 * Go ham on bug/fix/styling → everyone
+
+
