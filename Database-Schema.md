@@ -7,6 +7,7 @@ ______________________________________________________________________
 |username|String|required|
 |email|String|required|
 |password|String|required|
+|dob|String|required|
 |portfolioImage|Buffer|required ** bonus feature|
 |date|Date|default:Date.now|
 
