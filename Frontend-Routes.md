@@ -1,12 +1,18 @@
 ## Frontend Routes
 
 * `/`
-  * `Splash`
-  * `LoginContainer`
-    * `LoginForm`
-  * `SignupContainer`
-    * `SignupForm`
-  * `InfoContainer`
-    * `InfoItem`
+  * `Main`
+  * `Session`
+    * `LoginContainer`
+      * `LoginForm`
+    * `SignupContainer`
+      * `SignupForm`
+* `/home`
+  * `Map`
+    * `SearchBar`
+    * `FilterList`
+  * `Business`
+    * `Info`
+* `/dispensaries/:id`
 * `/users/:userId`
-  * `Profile Component`
+  * `Profile`
