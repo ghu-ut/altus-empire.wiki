@@ -4,7 +4,7 @@ ______________________________________________________________________
 ## User
 |Collection Name|Data Type|Details|
 |---|---|---|
-|handle|String|required|
+|username|String|required|
 |email|String|required|
 |password|String|required|
 |portfolioImage|Buffer|required ** bonus feature|
