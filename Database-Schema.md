@@ -14,6 +14,7 @@ ______________________________________________________________________
 |Collection Name|Data Type|Details|
 |---|---|---|
 |user|Schema.Types.ObjectId|ref: 'users'|
+|item|Schema.Types.ObjectId|ref: 'items'|
 |quantity|Number|required|
 |totalCost|Decimal128|required|
 |date|Date|default:Date.now|
@@ -21,4 +22,16 @@ ______________________________________________________________________
 ## Item
 |Collection Name|Data Type|Details|
 |---|---|---|
-|
+|itemName|String|required|
+|price|Number|required|
+|description|String|required|
+|date|Date|default:Date.now|
+
+## Review
+|Collection Name|Data Type|Details|
+|---|---|---|
+|user|Schema.Types.ObjectId|ref: 'users'|
+|item|Schema.Types.ObjectId|ref: 'items'|
+|rating|Number|required|
+|review|String|required|
+|date|Date|default:Date.now|
