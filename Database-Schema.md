@@ -7,7 +7,7 @@ ______________________________________________________________________
 |handle|String|required|
 |email|String|required|
 |password|String|required|
-|portfolioImage|Buffer|required| ** bonus feature|
+|portfolioImage|Buffer|required ** bonus feature|
 |date|Date|default:Date.now|
 
 ## UserOrdersSchema
