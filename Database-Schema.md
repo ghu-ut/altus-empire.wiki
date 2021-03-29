@@ -27,7 +27,7 @@ ______________________________________________________________________
 |description|String|required|
 |date|Date|default:Date.now|
 
-## Review
+## ItemReview
 |Collection Name|Data Type|Details|
 |---|---|---|
 |user|Schema.Types.ObjectId|ref: 'users'|
@@ -36,7 +36,7 @@ ______________________________________________________________________
 |review|String|required|
 |date|Date|default:Date.now|
 
-## Store
+## Dispensary
 |Collection Name|Data Type|Details|
 |---|---|---|
 |user|Schema.Types.ObjectId|ref: 'users'|
@@ -44,3 +44,10 @@ ______________________________________________________________________
 |address|String|required|
 |description|String|required|
 
+## dispensaryReview
+|Collection Name|Data Type|Details|
+|---|---|---|
+|dispensaryName|String|ref: 'dispensaries'|
+|rating|Number|required|
+|review|String|required|
+|date|Date|default:Date.now|
