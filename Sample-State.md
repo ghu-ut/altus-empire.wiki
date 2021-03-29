@@ -45,6 +45,7 @@
   },
   session: {
     isAuthenticated: true,
+    isSignedIn: true,
     user: {
       id: "6060eehggegegghe",
       userName: "demoUser",
