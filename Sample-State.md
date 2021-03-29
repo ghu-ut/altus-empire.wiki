@@ -50,7 +50,7 @@
       id: "6060eehggegegghe",
       userName: "demoUser",
       portfolioImage: <ImageUrl>,
-      date: '2020-09-20',
+      dob: '1995-09-20',
       iat: 1616786745,
       exp: 1616991684
     }
