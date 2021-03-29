@@ -4,7 +4,7 @@ ______________________________________________________________________
 ##UserSchema
 |Document Name|Data Type|Details|
 |---|---|---|
-|Handle|String|required|
-|Email|String|required|
-|Password|String|required|
-|Date|Date|default:Date.now|
+|handle|String|required|
+|email|String|required|
+|password|String|required|
+|date|Date|default:Date.now|
