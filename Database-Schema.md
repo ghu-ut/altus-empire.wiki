@@ -44,7 +44,7 @@ ______________________________________________________________________
 |address|String|required|
 |description|String|required|
 
-## dispensaryReview
+## DispensaryReview
 |Collection Name|Data Type|Details|
 |---|---|---|
 |dispensaryName|String|ref: 'dispensaries'|
