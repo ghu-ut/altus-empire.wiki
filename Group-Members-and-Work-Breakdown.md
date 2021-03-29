@@ -1,6 +1,8 @@
 # Altus Empire
-
-Greta Hayes, Christine Yang, Kevin Mao, Hank Chen
+* Greta Hayes (Team Lead)
+* Christine Yang (Frontend Developer)
+* Hank Chen (Backend Developer)
+* Kevin Mao (Flex Developer)
 
 ## Day 0 (Sunday) 
 * Database Schema → Hank
