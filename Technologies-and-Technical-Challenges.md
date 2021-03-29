@@ -6,4 +6,6 @@
 
 ## Third-party API and Libraries
 
+* Google Maps API
+
 ## Technical Challenges
