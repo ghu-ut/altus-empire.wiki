@@ -15,3 +15,8 @@
 * `PATCH /api/reviews/:id` - updates a review
 * `DELETE /api/reviews/:id` - deletes a review
 * `GET /api/reviews/:id` - shows a review
+
+### `businesses`
+
+* `GET /api/business` - gets index of all businesses 
+* `GET /api/business/:id` - shows a specific business 
