@@ -16,7 +16,13 @@
 * `DELETE /api/reviews/:id` - deletes a review
 * `GET /api/reviews/:id` - shows a review
 
-### `businesses`
+### `dispensaries`
 
-* `GET /api/business` - gets index of all businesses 
-* `GET /api/business/:id` - shows a specific business 
+* `GET /api/dispensaries` - gets index of all dispensaries 
+* `GET /api/dispensaries/:id` - shows a specific dispensary 
+
+### `items`
+
+* `GET /api/items` - gets index of all items 
+* `GET /api/items/:id` - shows a specific item 
+
