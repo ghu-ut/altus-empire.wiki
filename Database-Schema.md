@@ -35,3 +35,12 @@ ______________________________________________________________________
 |rating|Number|required|
 |review|String|required|
 |date|Date|default:Date.now|
+
+## Store
+|Collection Name|Data Type|Details|
+|---|---|---|
+|user|Schema.Types.ObjectId|ref: 'users'|
+|storeName|String|required|
+|address|String|required|
+|description|String|required|
+
