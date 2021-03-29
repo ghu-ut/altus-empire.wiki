@@ -37,7 +37,7 @@
   },
   ui: {
     loading: true/false,
-    modals: true/false,
+    modal: "",
   },
   errors: {
     session: [],
