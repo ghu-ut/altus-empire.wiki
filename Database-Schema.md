@@ -1,7 +1,7 @@
 # MongoDB Schema
 ______________________________________________________________________
 
-## UserSchema
+## User
 |Collection Name|Data Type|Details|
 |---|---|---|
 |handle|String|required|
@@ -10,7 +10,7 @@ ______________________________________________________________________
 |portfolioImage|Buffer|required ** bonus feature|
 |date|Date|default:Date.now|
 
-## UserOrdersSchema
+## UserOrders
 |Collection Name|Data Type|Details|
 |---|---|---|
 |user|Schema.Types.ObjectId|ref: 'users'|
