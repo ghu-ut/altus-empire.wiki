@@ -14,5 +14,3 @@
   * `Business`
     * `Info`
 * `/dispensaries/:id`
-* `/users/:userId`
-  * `Profile`
