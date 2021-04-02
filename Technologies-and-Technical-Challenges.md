@@ -7,6 +7,7 @@
 ## Third-party API and Libraries
 
 * Google Maps API
-* AWS S3
 
 ## Technical Challenges
+
+* AWS S3
