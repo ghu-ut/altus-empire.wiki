@@ -15,4 +15,6 @@
   * `DispensaryComponent`
     * `DispensaryIndex`
 * `/dispensaries/:id`
+  * `DispensaryShow`
   * `ReviewsComponent`
+    * `ReviewsShow`
