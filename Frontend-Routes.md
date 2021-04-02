@@ -3,14 +3,16 @@
 * `/`
   * `Main`
   * `Session`
-    * `LoginContainer`
-      * `LoginForm`
-    * `SignupContainer`
-      * `SignupForm`
+    * `Modal`
+      * `LoginContainer`
+        * `LoginForm`
+      * `SignupContainer`
+        * `SignupForm`
+      * `Under21`
 * `/home`
-  * `Map`
-    * `SearchBar`
-    * `FilterList`
-  * `Business`
-    * `Info`
+  * `MapComponent`
+  * `SearchBarComponent`
+  * `DispensaryComponent`
+    * `DispensaryIndex`
 * `/dispensaries/:id`
+  * `ReviewsComponent`
